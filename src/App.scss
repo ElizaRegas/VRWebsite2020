@@ -253,6 +253,8 @@
 // ---------------------------------- VARIABLES -----------------------------------
 // COLORS
 $color-red: #9f0712;
+// the ground behind the photos, shown while the page and its photos load
+$color-ground: #0b0b0b;
 
 $color-grey-dark-1: #999;
 $color-grey-dark-2: #777;
@@ -285,9 +287,14 @@ body {
   margin: 0;
   padding: 0;
   overflow-x: hidden;
-  background-color: $color-red;
+  background-color: $color-ground;
   font-family: source code pro;
   min-width: 320px !important;
+}
+
+// the red lines between sections are this showing through the gaps
+main {
+  background-color: $color-red;
 }
 
 // body {
@@ -615,6 +622,7 @@ body {
 // Landing page ------------------------------------------------------------------
 .landingPage {
   &__landingBg {
+    background-color: $color-ground;
     background-image: url(images/vrlanding-med.jpg);
     background-attachment: fixed;
     height: 100vh;
@@ -1406,7 +1414,7 @@ form .submit:hover {
 }
 
 html {
-  background-color: $color-red;
+  background-color: $color-ground;
 }
 
 h2,
